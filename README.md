@@ -9,7 +9,8 @@ Just kidding, actually. My personal information deserves fair compensation, but 
 - My favorite color is purple
 
 #### Why TeaseQueen?
-Take a wild guess ;3
+Take a wild guess.~  
+Hey, by the way, I know what you did last night. That poor brain cell. You're never getting that one back, y'know?
 
 <!--
     What are you looking in here for? Were you hoping to find something special?

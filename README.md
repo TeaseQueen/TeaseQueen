@@ -3,7 +3,7 @@
 Just kidding, actually. My personal information deserves fair compensation, but I'll give you some freebies;  
 - Three items on this list are a lie,
 - The first statement's truth depends on the fourth,
-- I have a small social circle,
+- I have a large social circle,
 - My ferret's name is Slinky,
 - I'm intimately connected to the Netherlands, and
 - My favorite color is purple
